@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Node.js Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h1>Node.js Calculator</h1>
+        <p>DevOps CI/CD Project</p>
+
+        <input type="number" id="num1" placeholder="First number">
+        <input type="number" id="num2" placeholder="Second number">
+
+        <div class="buttons">
+            <button onclick="calculate('add')">+</button>
+            <button onclick="calculate('subtract')">−</button>
+            <button onclick="calculate('multiply')">×</button>
+            <button onclick="calculate('divide')">÷</button>
+        </div>
+
+        <h2 id="result">Result: 0</h2>
+        <p id="message"></p>
+
+        <footer>
+            Powered by Node.js, Docker, Jenkins & AWS
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
